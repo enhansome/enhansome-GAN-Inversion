@@ -312,7 +312,7 @@ CVPR 2021 (oral). [\[PDF\]](https://arxiv.org/abs/2011.12799) \[[Code](https://g
 
 **Encoding in Style: a StyleGAN Encoder for Image-to-Image Translation.**<br>
 *Elad Richardson, Yuval Alaluf, Or Patashnik, Yotam Nitzan, Yaniv Azar, Stav Shapiro, Daniel Cohen-Or.*<br>
-CVPR 2021. \[[PDF](https://arxiv.org/abs/2008.00951)] \[[Code](https://github.com/eladrich/pixel2style2pixel) ⭐ 3,352 | 🐛 11 | 🌐 Jupyter Notebook | 📅 2022-10-01] \[[Project](eladrich.github.io/pixel2style2pixel/)]
+CVPR 2021. \[[PDF](https://arxiv.org/abs/2008.00951)] \[[Code](https://github.com/eladrich/pixel2style2pixel) ⭐ 3,351 | 🐛 11 | 🌐 Jupyter Notebook | 📅 2022-10-01] \[[Project](eladrich.github.io/pixel2style2pixel/)]
 
 **GHFeat: Generative Hierarchical Features from Synthesizing Images.**<br>
 *Yinghao Xu, Yujun Shen, Jiapeng Zhu, Ceyuan Yang, Bolei Zhou.*<br>
@@ -638,7 +638,7 @@ ICLR 2020. \[[PDF](https://arxiv.org/abs/1907.07171)] \[[Project](https://ali-de
 
 **GANSpace: Discovering Interpretable GAN Controls.**<br>
 *Erik Härkönen, Aaron Hertzmann, Jaakko Lehtinen, Sylvain Paris.*<br>
-NeurIPS 2020. \[[PDF](https://arxiv.org/abs/2004.02546)] \[[Code](https://github.com/harskish/ganspace) ⭐ 1,796 | 🐛 29 | 🌐 Jupyter Notebook | 📅 2023-01-20]
+NeurIPS 2020. \[[PDF](https://arxiv.org/abs/2004.02546)] \[[Code](https://github.com/harskish/ganspace) ⭐ 1,797 | 🐛 29 | 🌐 Jupyter Notebook | 📅 2023-01-20]
 
 **Interpreting the Latent Space of GANs for Semantic Face Editing.**<br>
 *[Yujun Shen](http://shenyujun.github.io/), [Jinjin Gu](http://www.jasongt.com/), [Xiaoou Tang](http://www.ie.cuhk.edu.hk/people/xotang.shtml), [Bolei Zhou](http://bzhou.ie.cuhk.edu.hk/).*<br>
@@ -756,7 +756,7 @@ CVPR 2024. \[[PDF](https://arxiv.org/abs/2405.04356)] \[[Project](https://github
 
 **The Devil is in the Details: StyleFeatureEditor for Detail-Rich StyleGAN Inversion and High Quality Image Editing.**<br>
 *Denis Bobkov, Vadim Titov, Aibek Alanov, Dmitry Vetrov.*<br>
-CVPR 2024. \[[PDF](http://arxiv.org/abs/2406.10601)] \[[Code](https://github.com/ControlGenAI/StyleFeatureEditor) ⭐ 33 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2025-02-06]
+CVPR 2024. \[[PDF](http://arxiv.org/abs/2406.10601)] \[[Code](https://github.com/ControlGenAI/StyleFeatureEditor) ⭐ 35 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2025-02-06]
 
 **Robust One-Shot Face Video Re-enactment using Hybrid Latent Spaces of StyleGAN2.**<br>
 *[Trevine Oorloff](https://trevineoorloff.github.io/), [Yaser Yacoob](https://www.umiacs.umd.edu/people/yaser).*<br>
@@ -956,7 +956,7 @@ CVPR 2021. \[[PDF](https://arxiv.org/abs/2104.14754)] \[[Code](https://github.co
 
 **TediGAN: Text-Guided Diverse Image Generation and Manipulation.**<br>
 *Weihao Xia, Yujiu Yang, Jing-Hao Xue, Baoyuan Wu.*<br>
-CVPR 2021. \[[PDF](https://arxiv.org/abs/2012.03308)] \[[Data](https://github.com/weihaox/Multi-Modal-CelebA-HQ) ⭐ 261 | 🐛 0 | 🌐 Python | 📅 2024-06-01] \[[Code](https://github.com/weihaox/TediGAN) ⭐ 389 | 🐛 11 | 🌐 Python | 📅 2023-03-13]
+CVPR 2021. \[[PDF](https://arxiv.org/abs/2012.03308)] \[[Data](https://github.com/weihaox/Multi-Modal-CelebA-HQ) ⭐ 262 | 🐛 0 | 🌐 Python | 📅 2024-06-01] \[[Code](https://github.com/weihaox/TediGAN) ⭐ 389 | 🐛 11 | 🌐 Python | 📅 2023-03-13]
 
 **DeepI2I: Enabling Deep Hierarchical Image-to-Image Translation by Transferring from GANs.**<br>
 *yaxing wang, Lu Yu, Joost van de Weijer.*<br>
@@ -1141,4 +1141,4 @@ If you find this repo or our paper is helpful for your research, please consider
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._

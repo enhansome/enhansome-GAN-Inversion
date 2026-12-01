@@ -820,7 +820,7 @@
                 "open_issues": 11,
                 "owner": "eladrich",
                 "repo": "pixel2style2pixel",
-                "stars": 3352,
+                "stars": 3351,
                 "topics": [
                   "cvpr2021",
                   "generative-adversarial-network",
@@ -1728,7 +1728,7 @@
             "open_issues": 29,
             "owner": "harskish",
             "repo": "ganspace",
-            "stars": 1796,
+            "stars": 1797,
             "topics": [
               "deep-learning",
               "gan",
@@ -2112,7 +2112,7 @@
                 "open_issues": 1,
                 "owner": "ControlGenAI",
                 "repo": "StyleFeatureEditor",
-                "stars": 33,
+                "stars": 35,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:20:40.886Z"
@@ -2689,7 +2689,7 @@
                 "open_issues": 0,
                 "owner": "IIGROUP",
                 "repo": "MM-CelebA-HQ-Dataset",
-                "stars": 261,
+                "stars": 262,
                 "topics": [
                   "face-image-data",
                   "multimodal-data",
@@ -3173,7 +3173,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T16:46:26.061Z",
+    "last_updated": "2026-12-01T23:41:41.892Z",
     "original_repository_info": {
       "archived": false,
       "description": "[TPAMI 2022] GAN Inversion: A Survey",
